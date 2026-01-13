@@ -100,7 +100,7 @@ This project was developed to:
 
 ## 👤 Author
 
-Student – Engineering (Web Development Assignment)
+Student – Ashikaa Verma
 
 ---
 
